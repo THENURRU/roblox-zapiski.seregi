@@ -1,0 +1,16 @@
+# installed packages / downloaded models
+node_modules/
+kokoro/
+
+# generated audio
+vo/*.wav
+mix.wav
+mix_raw.wav
+
+# render output, previews, logs
+*.mp4
+part*.mp4
+p3_*.mp4
+chk/
+test/
+*.log
