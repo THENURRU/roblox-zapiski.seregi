@@ -3,9 +3,9 @@ node_modules/
 kokoro/
 
 # generated audio
-vo/*.wav
-mix.wav
-mix_raw.wav
+*/vo/*.wav
+**/mix.wav
+**/mix_raw.wav
 
 # render output, previews, logs
 *.mp4
@@ -14,3 +14,5 @@ p3_*.mp4
 chk/
 test/
 *.log
+*/chk/
+*/list.txt

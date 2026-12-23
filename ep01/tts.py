@@ -1,7 +1,8 @@
 import os, json, soundfile as sf, numpy as np
 D=os.path.dirname(os.path.abspath(__file__))
+ROOT=os.path.dirname(D)
 from kokoro_onnx import Kokoro
-k = Kokoro(f'{D}/kokoro/kokoro-v1.0.onnx',f'{D}/kokoro/voices-v1.0.bin')
+k = Kokoro(f'{ROOT}/kokoro/kokoro-v1.0.onnx',f'{ROOT}/kokoro/voices-v1.0.bin')
 lines = [
  "If you strap a jet engine to Grandma's rocking chair, she gets to bingo in five seconds.",
  "Except the chair just slides across the yard... and smashes right through the fence.",
