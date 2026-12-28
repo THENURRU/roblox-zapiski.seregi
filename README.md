@@ -12,6 +12,7 @@ English, Roblox-style animated Shorts in the "how to turn X into Y" build format
 | `ep03/` | Old school locker → submarine (64 s) |
 | `ep04/` | Grandma's wheelchair → race car (68 s) |
 | `ep05/` | Doghouse → tank (68 s) |
+| `ep06/` | Grandma's bathtub → speedboat (63 s) |
 
 Each episode folder has:
 
