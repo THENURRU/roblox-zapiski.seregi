@@ -13,6 +13,7 @@ English, Roblox-style animated Shorts in the "how to turn X into Y" build format
 | `ep04/` | Grandma's wheelchair → race car (68 s) |
 | `ep05/` | Doghouse → tank (68 s) |
 | `ep06/` | Grandma's bathtub → speedboat (63 s) |
+| `ep07/` | Lawn mower → helicopter (65 s, native 1080×1920 render) |
 
 Each episode folder has:
 
